@@ -1,4 +1,4 @@
-# THE FIRELINE — Member 4: Multi-Agent System & Intelligent Firefighting Coordination
+# FIRELINE NEXUS — Member 4: Multi-Agent System & Intelligent Firefighting Coordination
 
 Autonomous multi-agent coordination module developed independently as **Member 4's deliverable** for:
 
