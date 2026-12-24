@@ -1,0 +1,9 @@
+# THE FIRELINE - Member 4: Multi-Agent System & Intelligent Firefighting Coordination
+# Core dependencies (no paid APIs or external keys required)
+
+pandas>=2.2.0
+numpy>=1.26.0
+streamlit>=1.50.0
+plotly>=5.22.0
+matplotlib>=3.8.0
+pytest>=8.0.0

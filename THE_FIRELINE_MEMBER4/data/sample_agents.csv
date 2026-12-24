@@ -1,0 +1,13 @@
+agent_id,agent_type,name,latitude,longitude,speed_kmh,crew_size,water_capacity,remaining_water,fuel_capacity,remaining_fuel,battery_capacity,remaining_battery,clearing_capacity_ha_hr,sensor_payload_kg,notes
+GC01,ground_crew,Alpha Crew,11.4090,76.7020,6.5,12,450.0,450.0,0.0,0.0,0.0,0.0,0.0,0.0,SIMULATED: Hand-tool suppression crew with backpack pumps
+GC02,ground_crew,Bravo Crew,11.4310,76.7210,6.0,10,400.0,360.0,0.0,0.0,0.0,0.0,0.0,0.0,SIMULATED: Scrubland & mop-up rapid response crew
+GC03,ground_crew,Charlie Crew,11.4180,76.6780,7.0,14,500.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,SIMULATED: Low-water alert demonstration crew (20% remaining)
+FE01,fire_engine,Engine 101,11.4060,76.7050,55.0,0,4000.0,3800.0,180.0,155.0,0.0,0.0,0.0,0.0,SIMULATED: Heavy pumper stationed at Central Fire Station
+FE02,fire_engine,Engine 102,11.4290,76.7420,52.0,0,3500.0,3200.0,160.0,130.0,0.0,0.0,0.0,0.0,SIMULATED: East Sector road-tanker engine
+FE03,fire_engine,Engine 103,11.3910,76.7180,58.0,0,3000.0,900.0,150.0,32.0,0.0,0.0,0.0,0.0,SIMULATED: Low-fuel alert demonstration engine (21% fuel)
+H01,helicopter,Heli-Hawk 1,11.4020,76.6900,185.0,0,2500.0,2500.0,900.0,820.0,0.0,0.0,0.0,0.0,SIMULATED: Heavy-lift Bambi-bucket aerial firefighting helicopter
+H02,helicopter,Heli-Kite 2,11.4480,76.7490,170.0,0,1800.0,1600.0,780.0,680.0,0.0,0.0,0.0,0.0,SIMULATED: Agile mountain rescue & aerial drop helicopter
+B01,bulldozer,Dozer D-01,11.4150,76.7120,18.0,0,0.0,0.0,320.0,290.0,0.0,0.0,2.2,0.0,SIMULATED: Heavy tracked firebreak bulldozer (no water spraying)
+B02,bulldozer,Dozer D-02,11.4340,76.7520,16.0,0,0.0,0.0,300.0,240.0,0.0,0.0,1.8,0.0,SIMULATED: Forestry line-clearing bulldozer (no water spraying)
+DR01,drone,Recon Eagle-1,11.4100,76.7000,72.0,0,0.0,0.0,0.0,0.0,100.0,96.0,0.0,4.5,SIMULATED: Thermal IR & perimeter-mapping UAV
+DR02,drone,Recon Falcon-2,11.4390,76.7360,68.0,0,0.0,0.0,0.0,0.0,100.0,22.0,0.0,3.8,SIMULATED: Low-battery alert demonstration UAV (22% battery)

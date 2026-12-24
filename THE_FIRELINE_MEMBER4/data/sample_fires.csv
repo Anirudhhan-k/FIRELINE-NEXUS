@@ -1,0 +1,8 @@
+fire_id,latitude,longitude,severity,fire_intensity,fire_area,spread_rate,wind_speed,wind_direction,accessibility,terrain_type,risk_score,predicted_spread,vulnerable_assets,road_distance_km,notes
+F01,11.4125,76.6950,high,72.0,18.5,1.8,24.0,NE,good,forest_road,0.74,26.0,0.80,6.2,SIMULATED: Highway corridor edge fire near roadside ridge
+F02,11.4380,76.7320,moderate,50.0,11.0,1.1,18.0,E,moderate,scrubland,0.52,14.5,0.45,11.8,SIMULATED: Mixed scrubland spot fire with partial dirt-track access
+F03,11.4650,76.6480,critical,94.0,34.0,3.2,36.0,NE,poor,steep_ridge,0.93,52.0,0.95,,SIMULATED: Remote ridge crown fire threatening upper watershed
+F04,11.3840,76.7540,low,30.0,4.5,0.6,12.0,SE,good,grassland,0.28,6.0,0.20,8.4,SIMULATED: Low-intensity grass fire near eastern buffer zone
+F05,11.4510,76.7680,high,78.0,22.0,2.3,30.0,NE,moderate,dense_forest,0.81,34.0,0.75,16.5,SIMULATED: Fast-moving timber fire near eco-lodge boundary
+F06,11.3960,76.6310,critical,89.0,28.5,2.8,34.0,N,none,air_only,0.89,44.0,0.85,,SIMULATED: Canyon fire inaccessible by road or heavy machinery
+F07,11.4250,76.7090,moderate,56.0,14.0,1.4,20.0,NE,good,plantation,0.58,19.0,0.60,4.9,SIMULATED: Plantation understory fire near command staging area
