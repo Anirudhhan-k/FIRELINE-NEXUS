@@ -1,4 +1,13 @@
 
+<p align="center">
+  <img
+    src="assets/fireline-banner.png"
+    alt="THE FIRELINE"
+    width="100%"
+  />
+</p>
+
+
 <div align="center">
 
 # 🔥 THE FIRELINE
