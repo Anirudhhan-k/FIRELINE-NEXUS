@@ -10,7 +10,7 @@
 
 <div align="center">
 
-# 🔥 THE FIRELINE NEXUS
+# 🔥 FIRELINE NEXUS
 
 
 ### Autonomous Wildfire Intelligence & Emergency Decision-Support Platform
