@@ -1,4 +1,26 @@
-# THE FIRELINE — Autonomous Wildfire Intelligence & Emergency Decision-Support Platform
+
+<div align="center">
+
+# 🔥 THE FIRELINE
+
+### Autonomous Wildfire Intelligence & Emergency Decision-Support Platform
+
+**See the fire. Predict the spread. Protect what matters.**
+
+<p>
+  <img src="https://img.shields.io/badge/Project-Wildfire_Intelligence-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Simulation-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-Emergency_Response-red?style=for-the-badge" />
+</p>
+
+<p>
+  <b>Built for Ooty Hacks 2026</b>
+</p>
+
+---
+
+</div>
+
 
 **THE FIRELINE** (Ooty Hacks 2026) is an integrated wildfire simulation, Earth observation, uncertainty quantification, critical infrastructure protection, and human-supervised emergency response platform built for the **Nilgiris Biosphere** and extensible globally.
 
